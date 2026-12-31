@@ -1,0 +1,4 @@
+id	username	password	full_name	email	phone	department_id	designation	joining_date
+STF001	john.doe	demo101	John Doe	john@example.com	202-555-0101	DEP001	Software Engineer	2025-01-15
+STF002	jane.smith	demo102	Jane Smith	jane@example.com	202-555-0102	DEP002	HR Executive	2025-06-02
+STF003	adam.lee	demo103	Adam Lee	adam@example.com	202-555-0103	DEP003	Accountant	2026-03-09

@@ -1,11 +1,11 @@
 Faith
-├─ Database (Google Sheets)
+├─ Database                     # Google Sheets
 │  ├─ staff/                    # id, username, password_hash, salt, full_name, email, phone, department_id, designation, joining_date
 │  ├─ department/               # id, name, annual_leave, sick_leave
 │  ├─ newsflash/                # id, title, content, published_date, acknowledgement_required
 │  ├─ newsflash_read/           # id, staff_id, newsflash_id, read_date, acknowledged_date
 │  └─ leave_application/        # id, staff_id, leave_type, start_date, end_date, total_days, reason, status
-├─ Backend (Google Apps Script)
+├─ Backend                      # Google Apps Script
 │  ├─ Models.gs                 # Database read, create and update operations
 │  ├─ Controllers.gs            # Auth, Home, Profile, Newsflash, Leave and Pending
 │  ├─ Middlewares.gs            # Authentication, authorisation and access control
@@ -13,8 +13,8 @@ Faith
 │  ├─ Utils.gs                  # JSON responses, dates, IDs and validation
 │  ├─ Config.gs                 # Sheet names and application settings
 │  └─ Code.gs                   # Entry point (doGet, doPost)
-└─ Frontend (Expo React Native)
-   ├─ app/                      # Routes and navigation (Expo Router)
+└─ Frontend                     # Expo React Native
+   ├─ app/                      # Routes and navigation
    ├─ features/                 # Feature-specific UI, logic and Zustand stores
    ├─ components/               # Reusable UI components
    ├─ feedback/                 # Alerts, toasts, sheets and modals
