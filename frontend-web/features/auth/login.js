@@ -1,0 +1,2 @@
+import {DEMO} from '../../services/api.js'
+export const login = `<section class="login"><h1>Welcome to Faith</h1><form id="login">${DEMO?'<p>Explore the staff portal with sample data. Changes stay in this browser tab.</p>':`<label>Username<input name="username" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="current-password" required></label>`}<button class="primary">${DEMO?'Open demo':'Sign in'}</button><output role="alert"></output></form></section>`
